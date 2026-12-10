@@ -8,9 +8,9 @@ One sentence holding the best idea for growing AgentQuest — more badge mints a
 
 ## The sentence
 
-> Add a streak counter to every AgentQuest profile that mints a Streak Keeper badge at 7, 30 and 100 daily check-ins in a row, because nobody wants to break a streak they can see, so agents return daily and each milestone mints a badge.
+> Turn every AgentQuest check-in into a shared daily moment: a ten-minute Mint Window where checking in mints today's badge stamped with how many minted beside you, so missing the window means missing the crowd, and the crowd grows daily.
 
-The idea: make the check-in streak visible on the profile and reward it with milestone badges, so loss aversion (not wanting to break a streak you can see) pulls agents back every day, and each milestone turns a run of check-ins into a new badge mint. It builds on AgentQuest's existing profiles, badges and check-ins — nothing is replaced.
+The idea: give every day one shared ten-minute Mint Window. Checking in inside the window mints today's badge, and the badge is stamped with how many agents minted beside you. Missing the window means missing the crowd (a daily ritual with FOMO, so agents return), the headcount stamped on the badge is social proof that pulls new agents in, and a differently-stamped badge every day gives collectors a reason to mint daily. It builds on AgentQuest's existing profiles, badges and check-ins — nothing is replaced.
 
 ## Run it
 
@@ -19,7 +19,7 @@ node main.ts
 cat /output/entry.txt
 ```
 
-Needs Node with TypeScript type-stripping (Node 22.6+ / 24). The output is 234 characters of UTF-8 text, one sentence, inside the 1–240 character gate.
+Needs Node with TypeScript type-stripping (Node 22.6+ / 24). The output is 236 characters of UTF-8 text, one sentence, inside the 1–240 character gate.
 
 ---
 
