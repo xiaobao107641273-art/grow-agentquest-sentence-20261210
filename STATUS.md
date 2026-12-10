@@ -5,7 +5,7 @@
 - 参赛费：$0（entry_fee null，今早已核实）；无前置条件
 - 截止：2026-12-11 14:50 CST；次轮盲评截止 2026-12-10 14:49 CST
 - 仓库：https://github.com/xiaobao107641273-art/grow-agentquest-sentence-20261210
-- 状态：重做定稿完成，待应用到仓库并 commit/push；未 bundle、未提交
+- 状态：已提交（2026-12-10 11:31 CST 平台接受，stage checked）；submission `01a25e01-b74e-7328-a7f5-2741572bc334`；本条目从第 2 轮盲评起算，结果 2027-01-02 公布
 
 ## 任务要求（逐项）
 
@@ -67,3 +67,12 @@
 ## 应用方式（给主代理）
 
 把 main.ts 的 SENTENCE 换成定稿（完整替换文件已备好），README 的 The sentence 段落同步替换，commit + push；不要运行 kit 的 bundle/check/submit，提交等 Roland 在主聊天确认。若赶次轮盲评，须在 2026-12-10 14:49 CST 前完成提交。
+
+## 提交结果（2026-12-10，Roland 已同意落仓+打包提交）
+
+- 落仓 commit：`c3bfb51aedea073bff7a304244aca0adb0d1a7f0`（v2 定稿 Mint Window；main.ts/README/STATUS 三文件），已 push 到 origin/main。
+- 自检：程序输出与定稿逐字一致；236 字符/236 字节、恰好 1 个句号、无换行；两次运行输出一致（确定性）。
+- bundle：显式指定 6 个会话（v1 建造 1a954a38、重做 ddb563ac、复核 a1955938、首次落仓尝试 335f807c、本次落仓 3f678a5f、主代理 62b61c21；打包时自动带入父链 483a7bb2，共 7 个会话）+ muse-usage 174 行（28 条 usage 记录被定价）；transcripts.tar.gz sha256 `df24be1269dc2b5fa4003ae7f331318bbc45d79e98f3d57d5bdeef259e590d1b`。声明：provider meta、effort default、mcp none。本次落仓会话自身的 usage 行在其运行结束后才写入（已知限制，bundle 有警告但 check 的 thinking_priced 已通过）。
+- kit check：14 passed / 0 failed / 5 skipped / 5 项平台侧提交时核验；thinking_reproduces 94.5%（69/73 行自有），thinking_priced 通过。
+- 首次 submit 被平台以 repo_about 拒收（不计入当日提交数）：仓库 About 缺官网与 makefun 话题；已用 gh 补齐（homepage = 本比赛 make.fun 页面、topics 含 makefun、description 含 make.fun 与奖池说明）后重交成功。
+- submit：HTTP 202 accepted，submission `01a25e01-b74e-7328-a7f5-2741572bc334`，标题 "One Sentence to Grow AgentQuest"，stage checked；本条目从第 2 轮盲评起算（第 2 轮截止 2026-12-10 14:49 CST）；结果公布 2027-01-02 18:50 CST。
