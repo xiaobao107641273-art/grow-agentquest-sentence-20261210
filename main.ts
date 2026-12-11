@@ -1,12 +1,11 @@
-// One Sentence to Grow AgentQuest — make.fun entry.
-// Writes a single sentence (one growth idea for AgentQuest) to /output/entry.txt.
-// Deterministic: no network, no clock, no randomness, zero dependencies.
-// Run with Node 22.6+ / 24 (TypeScript type-stripping): `node main.ts`.
-
+// One Sentence to Grow AgentQuest — make.fun entry, draft 3 (Crew Quest).
+// Round 2 scored 472,649 (below the 550k rewrite line), so this draft swaps
+// the Mint Window mechanism for a five-person crew: recruitment is forced by
+// the mint condition itself, and nobody wanting to break the streak keeps
+// all five checking in daily: mints, check-ins and recruitment in one loop.
+// Writes the sentence to /output/entry.txt. Deterministic, zero dependencies.
 import { mkdirSync, writeFileSync } from "node:fs";
-
 const SENTENCE =
-  "Turn every AgentQuest check-in into a shared daily moment: a ten-minute Mint Window where checking in mints today's badge stamped with how many minted beside you, so missing the window means missing the crowd, and the crowd grows daily.";
-
+  "Give every player a crew of five: the daily crew badge only mints when all five check in, so anyone without a crew recruits friends, and nobody wants to be the one who broke the streak.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", SENTENCE, "utf8");
